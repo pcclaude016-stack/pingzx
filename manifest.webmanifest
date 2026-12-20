@@ -1,0 +1,9 @@
+{
+  "name": "PingzX Network Monitor",
+  "short_name": "PingzX",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090f1e",
+  "theme_color": "#090f1e",
+  "description": "Mobile network response-time monitor"
+}
